@@ -47,7 +47,7 @@ jobs:
           path: registry
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - name: Install hx
         uses: arcanist-sh/setup-hx@v1
       - name: Install bhc
